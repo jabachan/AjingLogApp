@@ -1,4 +1,5 @@
 ---
+layout: privacy-policy
 title: Ajilog Privacy Policy for Android
 permalink: /android/privacy-policy/
 ---
